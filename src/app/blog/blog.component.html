@@ -1,0 +1,33 @@
+<div class="t bg-black">
+    <div class="contact" id="contact">
+      <h3>Contact Us</h3>
+      <form (ngSubmit)="onSubmit()" class="container mt-5">
+        <input
+          type="email"
+          name="email"
+          [(ngModel)]="email"
+          placeholder="Email"
+          class="email p-3"
+          pattern="[^@]+@[^@]+\.[a-zA-Z]{2,}"
+          required
+        />
+        <input
+          type="password"
+          name="password"
+          [(ngModel)]="password"
+          placeholder="Password"
+          class="password p-4"
+          pattern="^(?=.*[0-9])(?=.*[a-z])(?=.*[A-Z])(?=\S+$).{6,}$"
+          required
+        />
+        <input type="text" class="w-100 mt-3 ship" placeholder="shipping address">
+        <input type="text" class="w-100 mt-3 p-1 phone" placeholder="phone" > 
+        
+        <input type="submit" value="Sign In" class="btn btn-success" />
+        
+      </form>
+      <div *ngIf="errorMessage" class="alert alert-danger mt-3">{{ errorMessage }}</div>
+      <a href="#" class="m-3" routerLink="/register">Sign Up</a>
+    </div>
+  </div>
+

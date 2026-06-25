@@ -1,0 +1,47 @@
+<div class="bg-black">
+    <div class="container py-5">
+        <div class="d-flex justify-content-between">
+            <div>
+                <button [ngClass]="{'disabled': cartProducts.length === 0}" class="btn btn-danger my-5" (click)="clearCart()">Clear Cart</button>
+            </div>
+            <div>
+                <button  class="btn btn-success my-5" (click)="checkout()">Check Out</button>
+            </div>
+        </div>
+        <table class="table table-striped table-bordered table text-white">
+            <tr>
+                <th>Id</th>
+                <th>Image</th>
+                <th>Name</th>
+                <th>Type</th>
+                <th>Price</th>
+                <th>Delete</th>
+                <th>Quantity</th>
+            </tr>
+            <tr *ngFor="let cartProduct of cartProducts; let i = index">
+                <th>{{ i + 1 }}</th>
+                <th>
+                    <img [src]="cartProduct.image_location || 'assets/placeholder-image.jpg'" style="width: 50px;" alt="">                </th>
+                <th>{{ cartProduct.name }}</th>
+                <th>{{ cartProduct.type }}</th>
+                <th>{{ cartProduct.price }}</th>
+                <th>
+                    <button type="submit" class="btn btn-danger" (click)="deleteItems(i)">Delete</button>
+                </th>
+                <th>
+                    <input
+                        min="1"
+                        type="number"
+                        class="num"
+                        [(ngModel)]="cartProduct.quantity"
+                        (change)="onQuantityChange(cartProduct)"
+                    />
+                </th>
+            </tr>
+        </table>
+        <div class="text-white mt-4">
+            <strong>Total Price: </strong>
+            <input type="text" class="form-control d-inline-block w-auto" [value]="inputTotalPrice" readonly />
+        </div>
+ </div>
+</div>

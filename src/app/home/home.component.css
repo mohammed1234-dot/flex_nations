@@ -1,0 +1,358 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h1::after{
+    margin-top: 70px;
+content: "Welcome to Our Website!";
+display: block;
+font-size: 50px;
+color: white;
+text-align: center;
+position: absolute;
+top:10%;
+left: 50%;
+transform: translate(-50%,-50%);
+animation: fadeInOut 4s ease-in-out infinite;
+}
+/* @keyframes fadeInOut{
+0%{
+    color: white;
+    opacity: 1;
+}
+100%{
+    color: black;
+} */
+
+
+@keyframes responsiveMove {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(20px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.r {
+    width: 80%;
+    margin: 60px 150px;
+    height: 280px;
+    animation: responsiveMove 3s infinite ease-in-out;
+}
+
+/* Responsive adjustments for .r */
+@media screen and (max-width: 1200px) {
+    .r {
+        width: 90%;
+        height: 250px;
+        margin: 40px 100px;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .r {
+        width: 95%;
+        height: 220px;
+        margin: 30px 50px;
+        animation: responsiveMove 2.5s infinite ease-in-out;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .r {
+        width: 100%;
+        height: 200px;
+        margin: 20px 20px;
+        animation: responsiveMove 2s infinite ease-in-out;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .r {
+        width: 100%;
+        height: 180px;
+        margin: 10px 10px;
+        animation: responsiveMove 1.5s infinite ease-in-out;
+    }
+}
+
+.carousel-item img{
+    height: 600px;
+}
+
+.messag i{
+    position: absolute;
+    top:90%;
+    right: 50px;
+    display: block;
+    color: green;
+    font-size: 40px;
+    position: fixed;
+    z-index: 2000;
+}
+.messag i:hover{
+    transform: scale(1.2);
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+    
+}
+/* .s{
+    /* overflow: hidden; */
+    /* height: 250px; */
+    
+/* } */
+
+.back{
+    height:250px ;
+    background-color:  #F4F4F4 !important;
+    margin-left: 20px;
+    transform: translate(-15px, 100px);
+    transform-origin:center ;
+    border-radius: 10px;
+    transform: skew(-10deg);
+    z-index: 13;
+}
+/* .our-athletes{
+    /* background-color: white; */
+
+.our-athletes h3{
+    background-color: rgba(84, 90, 96, 0.199);
+    width: 600PX;
+    padding: 15px;
+    border-radius: 20px;
+    color: white;
+    font-family: lora;
+    font-weight: bolder;
+    font-style:italic;
+    margin-left: 300px;
+    margin-bottom: 50px;
+    
+}
+.our-athletes button{
+    width: 400px;
+    margin:  20px auto ;
+    padding: 10px;
+    font-size: 30px;
+    border: 1px 10px 10px 10px  white;
+    border-radius: 50px;
+    background-color: goldenrod;
+}
+.our-athletes button:hover {
+    background-color: gray;
+    color: white;
+    transition: all 0.5s ease-in-out;
+    animation: jump 0.8s infinite alternate ease-in-out;
+}
+/* @keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+    100% {
+        transform: scale(1.1);
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    } */
+    @keyframes jump {
+        0% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-10px);
+        }
+        100% {
+            transform: translateY(0);
+        }
+    }
+.our-athletes img{
+    width: 100%;
+    height: 520px;
+   
+}
+
+.img{
+    z-index: 14;
+    height: 250px;
+    transform: translateY(-250px);
+}
+.caro1{
+    width: 100%;
+    height: 100%;
+}
+.caro3{
+    width: 100%;
+}
+.ourproducts{
+    text-align: center;
+}
+.ourproducts h3{
+    background-color: rgba(84, 90, 96, 0.199);
+    width: 600PX;
+    padding: 15px;
+    border-radius: 20px;
+    color: white;
+    font-family: lora;
+    font-weight: bolder;
+    font-style:italic;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+.images{
+    margin-top: 50px;
+}
+
+.card-img{
+    width: 200px;
+    height: 300px;
+}
+.card{
+    height: 400px;
+    padding: 30px;
+    margin-left: 20px;
+    
+}
+.card-img:hover{
+transform: scale(0.8);
+/* transform: translateY(-10px);     */
+}
+.card{
+    height: 570px;
+    background-color: black;
+    border-color: #45a049;
+    color: #F4F4F4;
+
+}
+.card:hover{
+    box-shadow: 1px 1px 10px 1px #45a049;
+    transform: translateY(-10px);
+}
+.h5{
+    position: absolute;
+    bottom: 10%;
+    left: 32%;
+}
+.n{
+    position: absolute;
+bottom: 17%;
+left: 25%;
+}
+ .card-body p{
+text-align: center;
+padding: 10px;
+ }
+ .btn{
+   position: absolute;
+   bottom: 10px;
+left: 20%;
+
+border-radius: 15px;
+transition: all 0.3s ease-in-out;
+padding: 10px 50px;
+ }
+ .btn:hover{
+    transform: translateY(-10%);
+    background-color: #45a049;
+    transform: scale(1.2); 
+    transition: all 0.9s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+ }
+ /* .card-img:hover{
+    transform: translateY(10px);
+    transform: scale(1.1);
+    cursor: pointer;
+ } */
+ .row i{
+    font-size: 45px;
+    margin: 20px 10px;
+}
+.row h6{
+    font-size: 25px;
+    margin-top: 25px;
+}
+.h3{
+    font-family: lora;
+    font-style: italic;
+    font-size: 3rem;
+}
+.contact{
+    border: 1px 1px 10px solid;
+    /* height: px; */
+    position: relative;
+    bottom: 0;
+    left: 0;
+    display: block;
+}
+.contact i{
+    font-size: 25px;
+    color: whitesmoke;
+    margin-top: 10px;
+    padding: 10px 20px;
+}
+.contact i:hover{
+    color: gold;
+}
+.contact button{
+    border-radius:10px;
+    height: 50px;
+    width: 10%;
+    transform: skew(-10deg);
+}
+.contact button:hover{
+    transform: scale(1.1);
+
+    background-color: #45c84d;
+    color: white;
+}
+.h3::after{
+    content: "";
+    width: 200px;
+    height:2px;
+    background-color: gold;
+    position: absolute;
+    display: flex;
+    left: 43%;
+    transition: transform 0.3s;
+    transform: scaleX(0);
+}
+.h3:hover::after{
+    content: "";
+    width: 200px;
+    height:2px;
+    background-color: gold;
+    position: absolute;
+    display: flex;
+    left: 43%;
+    transform: scaleX(1);
+}
+.final{
+    background-color: black;
+    position: relative;
+}
+.f-img
+{
+    width: 100%;
+    height: 300px;
+    
+}
+.img-contentt{
+   
+        position: absolute;
+        top: 10%;
+        left: 100px;
+        transform: translate(-50%, -50%);
+        z-index: 10;
+        color: white; 
+        font-family: 20px;
+        font-weight: bold;
+        font-style: italic;
+        font-weight: lora;
+    
+    
+}

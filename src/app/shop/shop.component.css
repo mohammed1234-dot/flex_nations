@@ -1,0 +1,152 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.t{
+    background-color: black;
+    height: auto;
+}
+.anew{
+    margin-top: 190px;
+}
+.anew h3{
+font-family: lora;
+font-style: italic;
+font-size: 30px;
+font-weight: bold;
+position: relative;
+}
+.anew h3::after{
+    content: "";
+    display: block;
+    width: 100px;
+    height: 2px;
+    background-color: #45a049;
+    position: absolute;
+
+  }
+  .anew h3::before{
+    content: "";
+    display: block;
+    width: 100px;
+    height: 2px;
+    background-color: #45a049;
+    position: absolute;
+    top: 40px ;
+    left: 20px;
+
+  }
+  .containerr{
+    margin-top: 100px;
+  }
+  
+  
+.ourproducts{
+    text-align: center;
+}
+.ourproducts h3{
+    background-color: rgba(84, 90, 96, 0.199);
+    width: 600PX;
+    padding: 15px;
+    border-radius: 20px;
+    color: white;
+    font-family: lora;
+    font-weight: bolder;
+    font-style:italic;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+.images{
+    margin-top: 50px;
+}
+
+.card-img{
+    width: 200px;
+    height: 300px;
+}
+.card{
+    height: 400px;
+    padding: 30px;
+    margin-left: 20px;
+    
+}
+.card-img:hover{
+transform: scale(0.8);
+/* transform: translateY(-10px);     */
+}
+.card{
+    height: 570px;
+    background-color: black;
+    border-color: #45a049;
+    color: #F4F4F4;
+
+}
+.card:hover{
+    box-shadow: 1px 1px 10px 1px #45a049;
+    transform: translateY(-10px);
+}
+.h5{
+    position: absolute;
+    bottom: 10%;
+    left: 32%;
+}
+.n{
+    position: absolute;
+bottom: 17%;
+left: 25%;
+}
+ .card-body p{
+text-align: center;
+padding: 10px;
+ }
+ .btn{
+   position: absolute;
+   bottom: 10px;
+left: 20%;
+
+border-radius: 15px;
+transition: all 0.3s ease-in-out;
+padding: 10px 50px;
+ }
+ .btn:hover{
+    transform: translateY(-10%);
+    background-color: #45a049;
+    transform: scale(1.2); 
+    transition: all 0.1s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    
+ }
+ 
+ .contact{
+    border: 10px gray;
+ }
+ .contact i{
+    font-size: 25px;
+    color: whitesmoke;
+    margin-top: 10px;
+    padding: 10px 20px;
+}
+.contact i:hover{
+    color: gold;
+}
+.contact button{
+    border-radius:10px;
+    height: 50px;
+    width: 10%;
+    transform: skew(-10deg);
+    font-size: 23px;
+    font-family: lora;
+    background-color: transparent;
+    color: white;
+}
+.contact button:hover{
+    transform: scale(1.1);
+    /* transform: translateY(-10px); */
+    background-color: #45c84d;
+    color: white;
+    transition: all 0.7s ease-in-out;
+}

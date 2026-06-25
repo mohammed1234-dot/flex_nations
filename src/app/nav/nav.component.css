@@ -1,0 +1,47 @@
+.navbar{
+    background-color: #333 !important ;
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+    top: 0;
+    background: linear-gradient(to right,  #0a0a0a,#0a0a0a,#0a0a0a, #004d00);
+    
+}
+a{
+    color: rgb(146, 135, 73);
+}
+a:hover{
+    color: white;
+}
+.active{
+    background-color: white;
+    color:black ;
+    border-radius: 10px;
+}
+.icon{
+    font-size: 30px;
+    color: white;
+    transition: all 0.5s;
+}
+.icon:hover{
+ color: blue;   
+}
+i{
+    color: white;
+    font-size: 2rem;
+    padding-right: 30px;
+    transition: all 0.5s;
+}
+i:hover{
+  color:blue;
+}
+.c{
+    position: relative;
+}
+#cartCounter{
+    position: absolute;
+    top: 1%;
+    display: block;
+    right: 10%;
+    color: white;
+}
